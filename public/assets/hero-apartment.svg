@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#3399FF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FF6B35" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#eef8ff" />
+  <g transform="translate(80,80)">
+    <rect width="1440" height="740" rx="16" fill="url(#g)" />
+    <text x="90" y="120" font-family="Source Sans Pro, Arial" font-size="42" fill="#023047">Appartement HUT — Visite virtuelle</text>
+    <circle cx="300" cy="320" r="80" fill="#FFF" stroke="#e6eefb" />
+    <rect x="420" y="260" width="700" height="240" rx="8" fill="#fff" stroke="#e6eefb" />
+  </g>
+</svg>
